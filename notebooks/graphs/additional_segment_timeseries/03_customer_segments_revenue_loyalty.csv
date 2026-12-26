@@ -1,0 +1,21 @@
+analysis_segment,loyalty_tier,revenue,customers,transactions
+At Risk / Needs Attention,Bronze,338848.68,7118,7168
+At Risk / Needs Attention,Gold,65955.43,1417,1434
+At Risk / Needs Attention,Platinum,17312.85,355,357
+At Risk / Needs Attention,Silver,147538.26,3072,3092
+Champions,Bronze,1364373.59,4418,11847
+Champions,Gold,526690.68,1662,4968
+Champions,Platinum,129486.4,414,1197
+Champions,Silver,833984.0599999999,2612,7273
+Low Value / Lost,Bronze,21758.55,1821,1821
+Low Value / Lost,Gold,4539.7,370,370
+Low Value / Lost,Platinum,855.11,102,102
+Low Value / Lost,Silver,9673.75,734,734
+Loyal / High Value,Bronze,1512075.2,8195,14781
+Loyal / High Value,Gold,424080.49,2221,4364
+Loyal / High Value,Platinum,110594.41,598,1172
+Loyal / High Value,Silver,781294.27,4139,7840
+Potential Loyalists,Bronze,1240782.75,12310,14030
+Potential Loyalists,Gold,253878.0,2592,3170
+Potential Loyalists,Platinum,60647.76,638,765
+Potential Loyalists,Silver,529596.42,5303,6193

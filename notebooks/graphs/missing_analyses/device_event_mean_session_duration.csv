@@ -1,0 +1,16 @@
+device_type,event_type,session_duration_sec
+desktop,add_to_cart,130.8155405336096
+desktop,bounce,129.62244347772807
+desktop,click,130.4637478581683
+desktop,purchase,129.18719248081987
+desktop,view,130.64276546563923
+mobile,add_to_cart,130.27868966135637
+mobile,bounce,131.34729996411912
+mobile,click,130.68019973440528
+mobile,purchase,129.79431063191387
+mobile,view,130.85637344663326
+tablet,add_to_cart,130.4390454743571
+tablet,bounce,131.05569823434993
+tablet,click,128.9529166226355
+tablet,purchase,130.22841648590023
+tablet,view,131.1452061239292

@@ -1,0 +1,16 @@
+device_type,event_type,event_count
+desktop,add_to_cart,97487
+desktop,bounce,65284
+desktop,click,129562
+desktop,purchase,35323
+desktop,view,357777
+mobile,add_to_cart,167285
+mobile,bounce,111480
+mobile,click,222896
+mobile,purchase,60657
+mobile,view,613828
+tablet,add_to_cart,13766
+tablet,bounce,9345
+tablet,click,18926
+tablet,purchase,5071
+tablet,view,51013

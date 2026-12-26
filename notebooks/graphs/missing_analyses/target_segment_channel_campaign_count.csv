@@ -1,0 +1,24 @@
+target_segment,channel,campaign_count
+All,Affiliate,2
+All,Display,1
+All,Email,1
+All,Paid Search,1
+All,Social,3
+Churn Risk,Affiliate,2
+Churn Risk,Display,1
+Churn Risk,Email,6
+Churn Risk,Paid Search,1
+Churn Risk,Social,1
+Deal Seekers,Display,2
+Deal Seekers,Email,2
+Deal Seekers,Paid Search,5
+Deal Seekers,Social,1
+High Value,Affiliate,3
+High Value,Display,2
+High Value,Email,1
+High Value,Paid Search,3
+New Customers,Affiliate,4
+New Customers,Display,3
+New Customers,Email,1
+New Customers,Paid Search,1
+New Customers,Social,3

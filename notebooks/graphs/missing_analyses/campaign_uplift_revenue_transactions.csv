@@ -1,0 +1,52 @@
+campaign_id,channel,objective,expected_uplift,actual_revenue,transaction_count
+0,,,,1690120.04,20955
+1,Paid Search,Cross-sell,0.022,82045.31,946
+2,Email,Retention,0.116,160482.03,1978
+3,Email,Reactivation,0.1,140606.61,1758
+4,Display,Reactivation,0.111,143495.73,1851
+5,Social,Acquisition,0.144,184244.86,2231
+6,Affiliate,Reactivation,0.087,134758.95,1690
+7,Paid Search,Cross-sell,0.136,171224.62,2168
+8,Paid Search,Cross-sell,0.128,160195.13,2027
+9,Social,Retention,0.113,154304.06,1898
+10,Email,Cross-sell,0.034,89725.56999999999,1099
+11,Affiliate,Reactivation,0.104,146171.65,1814
+12,Email,Acquisition,0.032,81065.91,1027
+13,Display,Reactivation,0.063,111548.36,1328
+14,Email,Retention,0.092,139370.29,1715
+15,Social,Retention,0.086,127703.92,1604
+16,Email,Reactivation,0.118,166515.24,1993
+17,Display,Retention,0.14,169313.35,2164
+18,Affiliate,Retention,0.139,187497.2,2269
+19,Affiliate,Acquisition,0.087,138346.87,1650
+20,Social,Reactivation,0.059,115554.62,1331
+21,Email,Acquisition,0.09,138931.35,1720
+22,Affiliate,Reactivation,0.038,99950.54,1136
+23,Paid Search,Retention,0.107,148228.04,1843
+24,Display,Acquisition,0.063,118302.21,1391
+25,Paid Search,Cross-sell,0.119,169397.56,2026
+26,Email,Reactivation,0.037,92208.63,1129
+27,Display,Retention,0.057,114782.58,1393
+28,Affiliate,Acquisition,0.093,131466.95,1671
+29,Email,Acquisition,0.14,180315.11,2224
+30,Social,Acquisition,0.052,96532.97,1203
+31,Affiliate,Cross-sell,0.108,153163.06,1901
+32,Social,Reactivation,0.051,103623.6,1310
+33,Display,Cross-sell,0.1,145389.27,1815
+34,Email,Reactivation,0.042,91057.71,1151
+35,Display,Acquisition,0.046,99854.95,1211
+36,Display,Reactivation,0.117,156868.34,1943
+37,Paid Search,Cross-sell,0.096,147819.33,1756
+38,Paid Search,Reactivation,0.065,112436.23,1330
+39,Affiliate,Retention,0.108,158275.12,1876
+40,Display,Cross-sell,0.105,151861.59,1899
+41,Social,Retention,0.058,107802.63,1322
+42,Paid Search,Retention,0.051,107324.94,1284
+43,Paid Search,Cross-sell,0.078,127853.43,1538
+44,Affiliate,Reactivation,0.141,175026.54,2271
+45,Affiliate,Retention,0.114,162651.75,1946
+46,Social,Cross-sell,0.03,83058.81,1002
+47,Affiliate,Cross-sell,0.066,120835.54,1470
+48,Paid Search,Acquisition,0.099,141531.6,1785
+49,Paid Search,Reactivation,0.128,165853.45,2138
+50,Email,Retention,0.023,77272.21,947
